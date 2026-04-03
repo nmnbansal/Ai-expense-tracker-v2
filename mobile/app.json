@@ -1,0 +1,28 @@
+{
+  "expo": {
+    "name": "TrackWise AI",
+    "slug": "trackwise-ai",
+    "version": "1.0.0",
+    "icon": "./assets/Ai-expense-tracker.png",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.anonymous.aiexpensetracker"
+    },
+    "web": {
+      "bundler": "metro"
+    },
+    "android": {
+      "package": "com.anonymous.aiexpensetracker",
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/Ai-expense-tracker.png",
+        "backgroundColor": "#FFFFFF"
+      }
+    },
+    "plugins": [
+      "expo-asset",
+      "expo-font"
+    ]
+  }
+}
